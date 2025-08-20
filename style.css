@@ -1,0 +1,183 @@
+:root {
+  --Sec-color: #1d809f;
+}
+body {
+  font-family: "Source Sans Pro", sans-serif;
+  overflow-x: hidden;
+}
+
+/* Header styling */
+.masthead {
+  height: 100vh;
+  min-height: 500px;
+  background-image: url("img/bg1.jpg");
+  background-size: cover;
+  color: white;
+}
+.btn-main {
+  background-color: var(--Sec-color);
+}
+
+/* Sidebar navigation */
+#sidebar-wrapper {
+  position: fixed;
+  z-index: 1000;
+  right: 0;
+  width: 250px;
+  height: 100%;
+  transform: translateX(250px);
+  transition: all 0.4s ease;
+  background: #212529;
+}
+
+.sidebar-nav {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sidebar-nav li {
+  text-indent: 20px;
+  line-height: 50px;
+}
+
+.sidebar-nav li a {
+  display: block;
+  text-decoration: none;
+  color: #ddd;
+  font-weight: 500;
+}
+
+.sidebar-nav li a:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.menu-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1001;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  width: 50px;
+  height: 50px;
+  text-align: center;
+  line-height: 50px;
+  border-radius: 50%;
+}
+.about {
+  min-height: 50vh;
+}
+
+.services {
+  min-height: 70vh;
+  background-color: var(--Sec-color);
+}
+/* Service icons */
+.service-icon {
+  display: inline-block;
+  width: 80px;
+  height: 80px;
+  line-height: 80px;
+  text-align: center;
+  background-color: var(--Sec-color);
+  color: white;
+  font-size: 2rem;
+  border-radius: 50%;
+}
+.services .fa-solid,
+.services .fa-regular {
+  color: var(--Sec-color);
+}
+/* Portfolio items */
+.portfolio-item {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  max-width: 530px;
+  margin: auto;
+}
+
+.portfolio-item .caption {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--Sec-color);
+  opacity: 0;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.portfolio-item:hover .caption {
+  opacity: 1;
+}
+
+/* Callout section */
+.callout {
+  padding: 10rem 0;
+  background-image: url(img/bg2.jpg);
+  background-size: cover;
+  color: white;
+}
+
+/* Map section */
+.map {
+  height: 400px;
+}
+
+.map iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.bg-main {
+  background-color: var(--Sec-color);
+  min-height: 50vh;
+}
+
+/* Footer */
+.footer {
+  display: flex;
+  align-items: center;
+  padding: 1rem 0;
+  background-color: #212529;
+  color: white;
+}
+
+.social-link {
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  line-height: 50px;
+  text-align: center;
+  border-radius: 50%;
+  background-color: var(--Sec-color);
+  margin: 0 10px;
+}
+
+/* Scroll to top button */
+.scroll-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 999;
+  width: 50px;
+  height: 50px;
+  text-align: center;
+  line-height: 50px;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border-radius: 50%;
+}
